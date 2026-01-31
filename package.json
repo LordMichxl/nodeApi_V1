@@ -1,0 +1,24 @@
+{
+  "name": "nodeserver_v1",
+  "version": "1.0.0",
+  "description": "Api rest with nodejs",
+  "keywords": [
+    "nodejs",
+    "server",
+    "expressjs",
+    "jwt",
+    "token",
+    "multer"
+  ],
+  "license": "ISC",
+  "author": "Michel BASSE",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
